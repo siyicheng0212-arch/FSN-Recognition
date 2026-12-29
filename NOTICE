@@ -1,0 +1,20 @@
+FSN-Recognition
+Siyi Cheng, Jiale Xiao, Mengyuan Dai, Weihan Gao, Jiansong Ji, Zhenglin Chen,
+Dongmei Yu and Peiwu Qin
+
+Original code, documentation, web annotations, web logits and the authors' contributions
+to the weights are licensed under CC BY-NC 4.0 (LICENSE). Linked videos remain
+subject to their owners' terms.
+
+The package includes seven class scores and coded annotations for the clinical
+clips. These data remain outside the CC BY-NC 4.0 license above. Original
+clinical recordings and the mapping to source files are not distributed.
+
+VideoMAEv2 by OpenGVLab (MIT, licenses/LICENSE_videomaev2.txt)
+https://github.com/OpenGVLab/VideoMAEv2
+We fine-tuned the K710 student with a seven-class head, with and without LRM.
+Base weights: https://huggingface.co/OpenGVLab/VideoMAE2 (licenses/Apache-2.0.txt)
+
+ASFormer by ChinaYi (MIT, licenses/LICENSE_asformer.txt)
+https://github.com/ChinaYi/ASFormer/tree/e1bbe4f3ed083748f91467c51a63ac2a8b9277ad
+model/temporal.py adapts ASFormer for clip classification within a recording.

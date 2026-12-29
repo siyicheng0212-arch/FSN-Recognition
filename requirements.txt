@@ -1,0 +1,15 @@
+# Linux, Python 3.12.3, CUDA 12.8
+--extra-index-url https://download.pytorch.org/whl/cu128
+numpy==1.26.4
+torch==2.8.0+cu128
+torchvision==0.23.0+cu128
+nvidia-cublas-cu12==12.8.4.1
+nvidia-cudnn-cu12==9.10.2.21
+nvidia-cuda-runtime-cu12==12.8.90
+nvidia-cuda-nvrtc-cu12==12.8.93
+triton==3.4.0
+safetensors==0.8.0
+decord==0.6.0
+opencv-python==4.11.0.86
+timm==0.4.12
+einops==0.7.0

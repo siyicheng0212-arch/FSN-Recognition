@@ -1,0 +1,74 @@
+{
+  "fsn_videomaev2.safetensors": {
+    "encoder": "lrm",
+    "epoch": 26,
+    "sha256": "6f1c7c007b0a65a149546b7a78ee1c4af614576ac86b65e472a288bb28010d60",
+    "training_checkpoint_sha256": "087cea4484c65ea3c53692cd530f9ce1f74c5d3fe723b14c35b6c9b695135a73"
+  },
+  "videomaev2.safetensors": {
+    "encoder": "plain",
+    "epoch": 23,
+    "sha256": "a84f2ab18cb8ba97ada86199a2e5181090f67abeb4dae4cdafb4e5c5f22fcdc9",
+    "training_checkpoint_sha256": "807df32215e1825d49206c1187bbe6b0d028e08681caa4f0d41e06ad51fd459c"
+  },
+  "asformer_1.safetensors": {
+    "encoder": "lrm",
+    "context": "1",
+    "epoch": 45,
+    "sha256": "9d116f4068d828d8cc726bc25a0bc144fc624bea689e079246513ff2d08bb64a"
+  },
+  "asformer_3.safetensors": {
+    "encoder": "lrm",
+    "context": "3",
+    "epoch": 18,
+    "sha256": "ccd4f1ba235bc32984098b138bef8866df798f60bc0db6a701814525037e3e64"
+  },
+  "asformer_5.safetensors": {
+    "encoder": "lrm",
+    "context": "5",
+    "epoch": 5,
+    "sha256": "0857b679e9b9c4b87e78ed5af47992ff4c413bc66e92dd05bc913f29ac02513b"
+  },
+  "asformer_9.safetensors": {
+    "encoder": "lrm",
+    "context": "9",
+    "epoch": 10,
+    "sha256": "e0f8f3a4ae48313eb7e9b8c734dbe213b1e46680c9735dac20529ae022082c93"
+  },
+  "asformer_full.safetensors": {
+    "encoder": "lrm",
+    "context": "full",
+    "epoch": 22,
+    "sha256": "6096ea408076dacb8eb1996f0567527d903ac5a7c668882e6c1159665755d481"
+  },
+  "plain_asformer_1.safetensors": {
+    "encoder": "plain",
+    "context": "1",
+    "epoch": 21,
+    "sha256": "11f3d14097efeb9de2d10f5e975d61a120210e43055872e09e4b627f6fdbc915"
+  },
+  "plain_asformer_3.safetensors": {
+    "encoder": "plain",
+    "context": "3",
+    "epoch": 4,
+    "sha256": "ebae25931e8693517f205b3ea07a2d86fa91595b2c7b907989f11769b174f2bb"
+  },
+  "plain_asformer_5.safetensors": {
+    "encoder": "plain",
+    "context": "5",
+    "epoch": 5,
+    "sha256": "0448a1703db20224e64fc2ed49b1a4341d33666707482a47a8245a51dddfa7a4"
+  },
+  "plain_asformer_9.safetensors": {
+    "encoder": "plain",
+    "context": "9",
+    "epoch": 8,
+    "sha256": "5c916b3f91a51f99db8ab15913f9904eeebb29fb15c3271108d2624162ab6b2c"
+  },
+  "plain_asformer_full.safetensors": {
+    "encoder": "plain",
+    "context": "full",
+    "epoch": 6,
+    "sha256": "7e73fe8358aac1bacad0d4f75e66c732dcd6039c333ba52ea880670ced361560"
+  }
+}

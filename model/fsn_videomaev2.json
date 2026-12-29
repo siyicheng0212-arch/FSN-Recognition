@@ -1,0 +1,36 @@
+{
+  "model": {
+    "arch": "videomaev2_local",
+    "backbone_source": "external/VideoMAEv2",
+    "pretrained": "external/weights/vit_b_k710_dl_from_giant.pth",
+    "seed": 22,
+    "deterministic": true,
+    "treatment": "delta_aligned_statistics",
+    "insertion_layers": [
+      9,
+      11
+    ],
+    "relation_seed_offsets": [
+      8,
+      10
+    ],
+    "radius": 2,
+    "latent": 128,
+    "temporal_mode": "self_only"
+  },
+  "training": {
+    "seed": 22,
+    "batch_size": 2,
+    "accumulation_steps": 16,
+    "warmup_epochs": 2,
+    "max_epochs": 100,
+    "patience": 5,
+    "base_lr": 0.000175,
+    "head_warmup_lr": 0.001,
+    "weight_decay": 0.05,
+    "layer_decay": 0.75,
+    "clip_grad": 20.0,
+    "horizontal_flip_probability": 0.5,
+    "selection_metric": "FIT_weighted_CE"
+  }
+}

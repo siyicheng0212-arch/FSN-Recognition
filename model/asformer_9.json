@@ -1,0 +1,23 @@
+{
+  "temporal": {
+    "head": "asformer",
+    "context": "9",
+    "seed": 22,
+    "input_width": 7,
+    "channels": 64,
+    "asformer_layers": 10,
+    "direction": "bidirectional",
+    "query_windows": "per_target",
+    "window_microbatch": 4,
+    "activation_checkpointing": true
+  },
+  "training": {
+    "seed": 22,
+    "max_epochs": 100,
+    "patience": 5,
+    "batch_sequences": 16,
+    "lr": 0.001,
+    "weight_decay": 0.01,
+    "grad_clip": 5.0
+  }
+}
